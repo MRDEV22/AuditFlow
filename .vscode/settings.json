@@ -1,0 +1,17 @@
+{
+  "dotnet.defaultSolution": "AuditFlow.InterviewLabs.sln",
+  "editor.formatOnSave": true,
+  "files.exclude": {
+    "**/bin": true,
+    "**/obj": true
+  },
+  "terminal.integrated.env.windows": {
+    "DOTNET_CLI_TELEMETRY_OPTOUT": "1"
+  },
+  "terminal.integrated.env.linux": {
+    "DOTNET_CLI_TELEMETRY_OPTOUT": "1"
+  },
+  "terminal.integrated.env.osx": {
+    "DOTNET_CLI_TELEMETRY_OPTOUT": "1"
+  }
+}

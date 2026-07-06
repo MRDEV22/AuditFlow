@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <RootNamespace>AuditFlow.Api</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AuditFlow.Application\AuditFlow.Application.csproj" />
+    <ProjectReference Include="..\AuditFlow.Domain\AuditFlow.Domain.csproj" />
+    <ProjectReference Include="..\AuditFlow.Infrastructure\AuditFlow.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>
